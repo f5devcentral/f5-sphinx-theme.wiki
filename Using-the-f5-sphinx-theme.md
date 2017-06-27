@@ -4,7 +4,7 @@ The f5-sphinx-theme is intended for use by projects under development in either 
 
 There are a number of helpful extensions and tools built in that improve the look and feel of documentation using the f5-sphinx-theme.
 
-- Support for Font Awesome icons. These can be added anywhere in rST docs using 
+- Support for Font Awesome icons (and other awesome things) from [sphinxjp-themes-basicstrap](https://pythonhosted.org/sphinxjp.themes.basicstrap/design.html#font-icon). These can be added anywhere in rST docs using 
   ```
   :fonticon:`fa fa-<icon_name>`
   ```
