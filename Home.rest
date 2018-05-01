@@ -1,5 +1,10 @@
 Welcome to the f5-sphinx-theme wiki! This wiki provides usage information for the f5-sphinx-theme.
 
+Branching Strategy
+------------------
+
+**UPDATE** The f5-sphinx-theme project follows a **branching** workflow. This change is required to give individual contributors access to the secure variables that allow the test script to deploy test documentation to the staging bucket for review. Travis doesn't make these variables available in pull request builds, which means PR-triggered builds cannot deploy test docs to staging. 
+
 Customizing CSS and Theme Assets
 --------------------------------
 The css styling for the project uses three css files:
